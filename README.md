@@ -18,3 +18,5 @@ python dynamic_island.py
 - Hides while a fullscreen window is in front
 
 Hover to open, scroll to switch tabs, right-click for the settings window (appearance, animation, behaviour, alerts, modules) or to quit.
+
+<img width="608" height="256" alt="a4030d04-2755-4d05-a967-842c28b95390" src="https://github.com/user-attachments/assets/42119497-49c0-46de-a129-084d6fabf827" />
