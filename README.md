@@ -1,17 +1,22 @@
-# Dynamic Island pour PC
+# IslandPC
 
-Une pilule animée en haut de l'écran, inspirée de l'iPhone (Python, PySide6).
+A Dynamic Island for PC, inspired by the iPhone. Built with Python and PySide6.
 
 ## Installation
 
-    pip install -r requirements.txt
-    python dynamic_island.py
+```bash
+pip install -r requirements.txt
+python dynamic_island.py
+```
 
-## Utilisation
+## Features
 
-- Survol : heure, batterie, CPU, RAM et contrôles média
-- Molette : minuteur, par pas d'une minute
-- Branchement ou débranchement du chargeur : alerte
-- Clic droit : quitter
+- **Idle:** a small pill showing the time and battery level
+- **Hover:** expands to show CPU, RAM and media controls
+- **Scroll wheel:** adds or removes one minute on the timer
+- **Charger plugged or unplugged:** shows an alert
+- **Right-click:** quits the app
 
-Pensé surtout pour Windows. macOS demande l'autorisation d'accessibilité ; sous Wayland, le placement et les touches média peuvent ne pas fonctionner.
+## Compatibility
+
+Designed mainly for Windows. On macOS, accessibility permission is required for media controls. On Linux with Wayland, window positioning and media keys may not work.
